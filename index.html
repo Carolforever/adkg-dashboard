@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="了解高效三方签名、异步分布式密钥生成，以及三个任务的操作流程。" name="description"/>
+  <title>
+   高效可靠分布式密钥管理软件产品 · 项目展示
+  </title>
+  <link href="./portal.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="site-header">
+   <a aria-label="高效可靠分布式密钥管理软件首页" class="brand" href="./">
+    <span aria-hidden="true" class="brand-mark">
+     钥
+    </span>
+    <span>
+     高效可靠分布式密钥管理软件
+     <small>
+      DISTRIBUTED KEY MANAGEMENT
+     </small>
+    </span>
+   </a>
+   <nav aria-label="主导航">
+    <a href="#capabilities">
+     平台能力
+    </a>
+    <a href="#tasks">
+     任务入口
+    </a>
+    <a href="#guide">
+     使用指引
+    </a>
+    <a href="#questions">
+     常见问题
+    </a>
+   </nav>
+  </header>
+  <main class="portal-main">
+   <section aria-labelledby="hero-title" class="product-hero">
+    <div>
+     <p class="eyebrow">
+      协同生成 · 共同签名 · 交互验证
+     </p>
+     <h1 id="hero-title">
+      高效可靠分布式密钥管理软件产品
+     </h1>
+     <p class="hero-subtitle">
+      — 基于区块链的分布式密钥管理系统
+     </p>
+     <p class="hero-description">
+      在统一工作台中操作多节点密钥生成、协作加解密和三方签名，并查看各阶段结果。
+     </p>
+     <div class="hero-actions">
+      <a class="button primary" href="#tasks">
+       查看三个任务 →
+      </a>
+      <a class="button secondary" href="#guide">
+       查看使用指引
+      </a>
+     </div>
+     <p class="quiet" id="welcome-message">
+      本页展示产品功能与操作流程。账号登录和实际协议操作需要运行工作台服务。
+     </p>
+    </div>
+    <div aria-label="三个节点通过协作完成协议" class="collaboration-card">
+     <div class="diagram-heading">
+      <span class="status-dot">
+      </span>
+      一个平台 · 两类协同协议
+     </div>
+     <div class="collaboration-diagram">
+      <div class="diagram-node node-a">
+       <span>
+        01
+       </span>
+       参与节点
+      </div>
+      <div class="diagram-node node-b">
+       <span>
+        02
+       </span>
+       参与节点
+      </div>
+      <div class="diagram-node node-c">
+       <span>
+        03
+       </span>
+       参与节点
+      </div>
+      <div class="diagram-center">
+       共同参与
+       <br/>
+       <strong>
+        协同完成
+       </strong>
+      </div>
+     </div>
+     <div class="diagram-caption">
+      <span>
+       按步骤发起
+      </span>
+      <span>
+       查看节点状态
+      </span>
+      <span>
+       验证运行结果
+      </span>
+     </div>
+    </div>
+   </section>
+   <section aria-labelledby="capabilities-title" class="content-section" id="capabilities">
+    <div class="section-heading">
+     <p class="eyebrow">
+      选择适合你的入口
+     </p>
+     <h2 id="capabilities-title">
+      你想先完成什么？
+     </h2>
+    </div>
+    <div class="capability-grid">
+     <article class="capability-card">
+      <span class="card-number">
+       01 / SIGNATURE
+      </span>
+      <h3>
+       高效三方签名
+      </h3>
+      <p>
+       让三个参与方共同完成密钥生成与消息签名，再通过验签确认消息是否发生变化。
+      </p>
+      <ul class="feature-list">
+       <li>
+        SM2 / ECDSA 两类签名算法
+       </li>
+       <li>
+        密钥生成 → 消息签名 → 签名验证
+       </li>
+       <li>
+        示例演示：对比原文与修改后的消息
+       </li>
+      </ul>
+      <a class="button secondary" href="#abort-signature">
+       查看三方签名流程 →
+      </a>
+     </article>
+     <article class="capability-card">
+      <span class="card-number">
+       02 / KEY GENERATION
+      </span>
+      <h3>
+       异步分布式密钥生成
+      </h3>
+      <p>
+       查看参与节点，共同生成并加载密钥，再通过一份保密材料体验多节点协作解密。
+      </p>
+      <ul class="feature-list">
+       <li>
+        SM2 / SM9 密钥生成入口
+       </li>
+       <li>
+        查看节点 → 生成密钥 → 检查并加载
+       </li>
+       <li>
+        使用示例：加密 → 投递 → 协作解密
+       </li>
+      </ul>
+      <a class="button secondary" href="#key-generation">
+       查看密钥生成流程 →
+      </a>
+     </article>
+    </div>
+   </section>
+   <section aria-labelledby="tasks-title" class="content-section task-section" id="tasks">
+    <div class="section-heading">
+     <p class="eyebrow">
+      按任务执行
+     </p>
+     <h2 id="tasks-title">
+      三个任务的操作流程
+     </h2>
+    </div>
+    <div class="task-entry-grid">
+     <article class="capability-card task-entry-card" id="key-generation">
+      <span class="card-number">
+       任务一 / KEY GENERATION &amp; UPDATE
+      </span>
+      <h3>
+       安全高效分布式密钥生成与更新机制
+      </h3>
+      <p>
+       选择 SM2 或 SM9，通过节点协作生成密钥，再删除选定旧批次并生成新批次，查看完整更新过程。
+      </p>
+      <ul class="feature-list">
+       <li>
+        选择 SM2 / SM9，确认参数与节点
+       </li>
+       <li>
+        共同生成密钥，查看生成结果
+       </li>
+       <li>
+        删除旧批次 → 生成并保存新密钥
+       </li>
+      </ul>
+     </article>
+     <article class="capability-card task-entry-card" id="key-storage">
+      <span class="card-number">
+       任务二 / KEY STORAGE &amp; USE
+      </span>
+      <h3>
+       高效可靠分布式密钥存储与使用机制
+      </h3>
+      <p>
+       从已存储的 SM2 / SM9 批次中查看公钥和节点内容，加载后完成保密消息的发送与协作解密。
+      </p>
+      <ul class="feature-list">
+       <li>
+        选择 SM2 / SM9 批次，查看节点内容
+       </li>
+       <li>
+        检查并加载所选批次
+       </li>
+       <li>
+        加密 → 投递 → 多节点协作解密
+       </li>
+      </ul>
+     </article>
+     <article class="capability-card task-entry-card" id="abort-signature">
+      <span class="card-number">
+       任务三 / DISTRIBUTED SIGNATURE
+      </span>
+      <h3>
+       抗恶意中止分布式数字签名机制
+      </h3>
+      <p>
+       进入高效三方签名系统，选择算法、安全模型和运行阶段，查看签名及验证结果。
+      </p>
+      <ul class="feature-list">
+       <li>
+        进入高效三方签名系统
+       </li>
+       <li>
+        选择运行阶段与安全模型
+       </li>
+       <li>
+        密钥生成 → 消息签名 → 签名验证
+       </li>
+      </ul>
+     </article>
+    </div>
+   </section>
+   <section aria-labelledby="guide-title" class="content-section guide-section" id="guide">
+    <div class="section-heading">
+     <p class="eyebrow">
+      从这里开始
+     </p>
+     <h2 id="guide-title">
+      使用工作台
+     </h2>
+     <p>
+      工作台在服务器上运行，使用浏览器即可操作。
+     </p>
+    </div>
+    <ol class="guide-grid">
+     <li>
+      <span class="guide-number">
+       1
+      </span>
+      <h3>
+       打开工作台
+      </h3>
+      <p>
+       使用项目管理员提供的工作台地址打开登录页。
+      </p>
+     </li>
+     <li>
+      <span class="guide-number">
+       2
+      </span>
+      <h3>
+       登录并选择系统
+      </h3>
+      <p>
+       使用工作台账号登录，随后在左侧选择协议或对应任务。
+      </p>
+      <a href="#tasks">
+       查看任务入口 →
+      </a>
+     </li>
+     <li>
+      <span class="guide-number">
+       3
+      </span>
+      <h3>
+       按步骤操作并查看结果
+      </h3>
+      <p>
+       确认参数和节点后发起操作。查看完成结果，再继续后续步骤。
+      </p>
+     </li>
+    </ol>
+   </section>
+   <section aria-labelledby="questions-title" class="content-section faq-section" id="questions">
+    <div class="section-heading">
+     <h2 id="questions-title">
+      常见问题
+     </h2>
+    </div>
+    <div class="faq-list">
+     <details>
+      <summary>
+       第一次体验，建议从哪里开始？
+      </summary>
+      <p>
+       启动工作台后，可从三方签名的示例演示开始，比较原文与修改后的消息的验签结果。也可以从异步分布式密钥生成开始，选择 SM2 或 SM9。
+      </p>
+     </details>
+     <details>
+      <summary>
+       为什么操作后需要等待？
+      </summary>
+      <p>
+       生成密钥、签名和解密需要执行相应处理，弹窗会显示运行状态。请等待完成提示后继续，操作期间不要重复提交；如出现失败提示，可根据提示检查后重试。
+      </p>
+     </details>
+     <details>
+      <summary>
+       为什么有些节点数和阈值不能修改？
+      </summary>
+      <p>
+       这些参数对应当前部署的协议配置。页面采用固定配置展示完整流程，具体值以系统内显示为准。
+      </p>
+     </details>
+     <details>
+      <summary>
+       不同账号的任务记录是独立的吗？
+      </summary>
+      <p>
+       当前平台采用共享工作区。登录后的用户可查看同一部署中的协议任务和历史结果；新建账号不会创建独立的协议环境。
+      </p>
+     </details>
+    </div>
+   </section>
+  </main>
+ </body>
+</html>
